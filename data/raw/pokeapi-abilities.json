@@ -4015,7 +4015,8 @@
     "description": "Raises this Pokémon's Defense by two stages when it's hit by a Water move.",
     "pokemon": [
       "sandygast",
-      "palossand"
+      "palossand",
+      "heatran-mega"
     ]
   },
   {
@@ -5490,12 +5491,6 @@
   {
     "id": 10059,
     "name": "decoy",
-    "description": "",
-    "pokemon": []
-  },
-  {
-    "id": 10060,
-    "name": "shield",
     "description": "",
     "pokemon": []
   }
