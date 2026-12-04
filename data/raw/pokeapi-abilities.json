@@ -5141,6 +5141,16 @@
     ]
   },
   {
+    "id": 315,
+    "name": "special-order",
+    "description": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+    "pokemon": [
+      "tatsugiri-curly-mega",
+      "tatsugiri-droopy-mega",
+      "tatsugiri-stretchy-mega"
+    ]
+  },
+  {
     "id": 10001,
     "name": "mountaineer",
     "description": "",
@@ -5491,6 +5501,12 @@
   {
     "id": 10059,
     "name": "decoy",
+    "description": "",
+    "pokemon": []
+  },
+  {
+    "id": 10060,
+    "name": "shield",
     "description": "",
     "pokemon": []
   }
