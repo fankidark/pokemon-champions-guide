@@ -6747,19 +6747,6 @@
     "description": "With Water Pledge, doubles the effect chance of friendly Pokémon’s moves for four turns."
   },
   {
-    "id": 520,
-    "name": "grass-pledge",
-    "type": "grass",
-    "category": "special",
-    "power": 80,
-    "accuracy": 100,
-    "pp": 10,
-    "priority": 0,
-    "target": "selected-pokemon",
-    "effectChance": null,
-    "description": "With Fire Pledge, damages opposing Pokémon for 1/8 their max HP every turn for four turns."
-  },
-  {
     "id": 521,
     "name": "volt-switch",
     "type": "electric",
